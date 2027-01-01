@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>اختبار كمية الحركة والطاقة الميكانيكية</title>
+  <style>
+    body { font-family: "Segoe UI", Tahoma, sans-serif; background: #f1f5f9; color: #0f172a; margin: 0; padding: 16px; line-height: 1.7; }
+    .container { max-width: 800px; margin: 0 auto; }
+    .header { background: #1e3a8a; color: #fff; padding: 20px; border-radius: 12px; text-align: center; margin-bottom: 18px; }
+    .card { background: #fff; border-radius: 12px; padding: 18px; margin-bottom: 14px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+    .card img { max-width: 100%; height: auto; display: block; margin: 12px auto; border: 1px solid #e2e8f0; border-radius: 8px; }
+    label.opt { display: block; padding: 9px 12px; margin: 6px 0; border: 1px solid #cbd5e1; border-radius: 8px; cursor: pointer; }
+    label.opt:hover { background: #eff6ff; border-color: #2563eb; }
+    input[type="text"], input[type="number"] { width: 100%; padding: 10px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 16px; box-sizing: border-box; margin-top: 6px; }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    button { width: 100%; background: #1e3a8a; color: #fff; border: none; padding: 14px; border-radius: 10px; font-size: 18px; font-weight: bold; cursor: pointer; }
+    button:disabled { opacity: 0.6; }
+    #result { display: none; padding: 18px; border-radius: 12px; text-align: center; margin-top: 16px; font-size: 18px; border: 1px solid #16a34a; background: #dcfce7; }
+    @media (max-width: 600px) { .grid2 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h2>اختبار كمية الحركة والطاقة الميكانيكية</h2>
+    <p>أجب عن جميع الأسئلة — في الخانات الرقمية اكتب <strong>الرقم فقط</strong> بدون وحدات</p>
+  </div>
+
+  <form id="quizForm">
+    <div class="card">
+      <div class="grid2">
+        <div>
+          <label>اسم الطالب ثلاثيًا:</label>
+          <input type="text" id="studentName" required />
+        </div>
+        <div>
+          <label>الصف / المجموعة:</label>
+          <input type="text" id="studentGrade" required />
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <p><strong>1.</strong> في تصادم غير مرن لنظام معزول، أي العبارات الآتية صحيحة؟</p>
+      <label class="opt"><input type="radio" name="q1" value="كل من كمية التحرك والطاقة الحركية محفوظتان"> كل من كمية التحرك والطاقة الحركية محفوظتان</label>
+      <label class="opt"><input type="radio" name="q1" value="كمية التحرك غير محفوظة والطاقة الحركية محفوظة"> كمية التحرك غير محفوظة والطاقة الحركية محفوظة</label>
+      <label class="opt"><input type="radio" name="q1" value="كمية التحرك محفوظة والطاقة الحركية تقل"> كمية التحرك محفوظة والطاقة الحركية تقل</label>
+      <label class="opt"><input type="radio" name="q1" value="كل من كمية التحرك والطاقة الكلية تقل"> كل من كمية التحرك والطاقة الكلية تقل</label>
+    </div>
+
+    <div class="card">
+      <p><strong>2.</strong> تحركت سيارة (A) كتلتها 1000 kg بسرعة 20 m/s نحو الشرق، فتصادمت بشاحنة (B) ساكنة كتلتها 3000 kg والتحمتا معًا. أجب عن المطاليب (الرقم فقط):</p>
+      <div class="grid2">
+        <div><label>أ) سرعة الجسم المدمج (m/s):</label><input type="number" step="any" name="q2a" /></div>
+        <div><label>ب) معامل الارتداد (e):</label><input type="number" step="any" name="q2b" /></div>
+      </div>
+      <div style="margin-top:10px;"><label>ج) الطاقة الحركية المفقودة (J):</label><input type="number" step="any" name="q2c" /></div>
+    </div>
+
+    <div class="card">
+      <p><strong>3.</strong> تصادمت كرتان ثم انفصلتا بعد التصادم، مع انخفاض مجموع طاقتيهما الحركيتين. نستنتج أن التصادم:</p>
+      <label class="opt"><input type="radio" name="q3" value="مرن تمامًا لأن الكرتين انفصلتا"> مرن تمامًا لأن الكرتين انفصلتا</label>
+      <label class="opt"><input type="radio" name="q3" value="غير مرن، ولا يشترط التحام الجسمين"> غير مرن، ولا يشترط التحام الجسمين</label>
+      <label class="opt"><input type="radio" name="q3" value="غير مرن تمامًا"> غير مرن تمامًا</label>
+      <label class="opt"><input type="radio" name="q3" value="لا يخضع لحفظ كمية التحرك"> لا يخضع لحفظ كمية التحرك</label>
+    </div>
+
+    <div class="card">
+      <p><strong>4.</strong> كرة A كتلتها 2.0 kg تتحرك بسرعة 6.0 m/s نحو الشرق وتصطدم بكرة B كتلتها 3.0 kg ساكنة فتلتصقان. كم مقدار النقص في الطاقة الحركية الكلية (الرقم فقط بـ J)؟</p>
+      <img src="q_balls_2_3_stick.png" alt="تصادم كرتي 2 و 3 كجم" />
+      <input type="number" step="any" name="q4" />
+    </div>
+
+    <div class="card">
+      <p><strong>5.</strong> تصطدم كرة مطاطية بجدار أملس بسرعة 10 m/s ثم ترتد بسرعة 6 m/s. ما قيمة معامل الارتداد e (الرقم فقط)؟</p>
+      <img src="q_wall_rebound.png" alt="ارتداد كرة عن جدار" />
+      <input type="number" step="any" name="q5" />
+    </div>
+
+    <div class="card">
+      <p><strong>6.</strong> يتحرك ملاط من الطين كتلته 0.50 kg بسرعة 8.0 m/s نحو عربة ساكنة كتلتها 1.50 kg ويلتصقان. أي عبارة تصف هذا التصادم؟</p>
+      <img src="q_clay_cart.png" alt="التصاق طين بعربة" />
+      <label class="opt"><input type="radio" name="q6" value="كمية التحرك والطاقة الحركية كلتاهما محفوظتان"> كمية التحرك والطاقة الحركية كلتاهما محفوظتان</label>
+      <label class="opt"><input type="radio" name="q6" value="لا تُحفظ كمية التحرك؛ لأن الجسمين التصقا"> لا تُحفظ كمية التحرك؛ لأن الجسمين التصقا</label>
+      <label class="opt"><input type="radio" name="q6" value="تتحرك الكتلتان بعد التصادم بسرعة مشتركة واحدة"> تتحرك الكتلتان بعد التصادم بسرعة مشتركة واحدة</label>
+      <label class="opt"><input type="radio" name="q6" value="ترتد العربة في عكس الاتجاه وتبقى كتلة الطين منفصلة"> ترتد العربة في عكس الاتجاه وتبقى كتلة الطين منفصلة</label>
+    </div>
+
+    <div class="card">
+      <p><strong>7.</strong> اصطدمت سيارة بحاجز فتشوهت وارتفعت حرارتها. الطاقة الحركية التي نقصت تحولت أساسًا إلى:</p>
+      <label class="opt"><input type="radio" name="q7" value="طاقة وضع فقط"> طاقة وضع فقط</label>
+      <label class="opt"><input type="radio" name="q7" value="طاقة داخلية وصوت وتشوه"> طاقة داخلية وصوت وتشوه</label>
+      <label class="opt"><input type="radio" name="q7" value="كمية تحرك إضافية"> كمية تحرك إضافية</label>
+      <label class="opt"><input type="radio" name="q7" value="كتلة إضافية للسيارة"> كتلة إضافية للسيارة</label>
+    </div>
+
+    <div class="card">
+      <p><strong>8.</strong> تتحرك الكرة A بسرعة 4 m/s نحو الكرة B الساكنة؛ بعد التصادم أصبحت سرعة B هي 3 m/s ومعامل الارتداد 0.50. فما سرعة الكرة A بعد التصادم؟</p>
+      <img src="q_balls_e_05.png" alt="تصادم كرتين بمعامل ارتداد 0.5" />
+      <label class="opt"><input type="radio" name="q8" value="0 m/s"> 0 m/s</label>
+      <label class="opt"><input type="radio" name="q8" value="0.5 m/s"> 0.5 m/s</label>
+      <label class="opt"><input type="radio" name="q8" value="1.0 m/s"> 1.0 m/s</label>
+      <label class="opt"><input type="radio" name="q8" value="2.0 m/s"> 2.0 m/s</label>
+    </div>
+
+    <div class="card">
+      <p><strong>9.</strong> إذا انخفض مجموع الطاقة الحركية لجسمين بمقدار 30 J أثناء تصادم معزول، فإن أدق تفسير هو أن:</p>
+      <label class="opt"><input type="radio" name="q9" value="30 J من الطاقة اختفت"> 30 J من الطاقة اختفت</label>
+      <label class="opt"><input type="radio" name="q9" value="تحولت 30 J إلى صور أخرى من الطاقة داخل النظام والمحيط القريب"> تحولت 30 J إلى صور أخرى من الطاقة داخل النظام والمحيط القريب</label>
+      <label class="opt"><input type="radio" name="q9" value="كمية التحرك انخفضت بمقدار 30 kg.m/s"> كمية التحرك انخفضت بمقدار 30 kg.m/s</label>
+    </div>
+
+    <button type="submit" id="submitBtn">إرسال الإجابات وعرض الدرجة</button>
+  </form>
+
+  <div id="result"></div>
+</div>
+
+<script>
+const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbzD9JiFqnETog-xk73Q28mEqNbQrWu5M7XjkDoNi0GxlskmB-eQwDlXrYnTiCkM1q57OA/exec";
+document.getElementById("quizForm").addEventListener("submit", async function(e) {
+  e.preventDefault();
+  const btn = document.getElementById("submitBtn");
+  btn.disabled = true;
+  btn.textContent = "جاري التصحيح والإرسال...";
+
+  const fd = new FormData(e.target);
+  const answers = {};
+  for (const [k, v] of fd.entries()) answers[k] = v;
+
+  const payload = {
+    name: document.getElementById("studentName").value.trim(),
+    grade: document.getElementById("studentGrade").value.trim(),
+    answers
+  };
+
+  try {
+    const res = await fetch(WEB_APP_URL, { method: "POST", body: JSON.stringify(payload) });
+    const data = await res.json();
+    const box = document.getElementById("result");
+    box.style.display = "block";
+    if (data.ok) {
+      const passed = (Number(data.score) / Number(data.total)) >= 0.5;
+      box.style.background = passed ? "#dcfce7" : "#fee2e2";
+      box.style.borderColor = passed ? "#16a34a" : "#dc2626";
+      box.innerHTML = `<strong>تم إرسال إجاباتك بنجاح!</strong><br>درجتك: ${data.score} من ${data.total} (<span dir="ltr">${data.percentage}</span>)`;
+      e.target.style.display = "none";
+    } else {
+      box.style.background = "#fee2e2";
+      box.style.borderColor = "#dc2626";
+      box.textContent = "حدث خطأ أثناء التسجيل: " + (data.error || "حاول مرة أخرى");
+      btn.disabled = false;
+      btn.textContent = "إرسال الإجابات وعرض الدرجة";
+    }
+  } catch (err) {
+    alert("تعذر الاتصال بالخادم.");
+    btn.disabled = false;
+    btn.textContent = "إرسال الإجابات وعرض الدرجة";
+  }
+});
+</script>
+</body>
+</html>
